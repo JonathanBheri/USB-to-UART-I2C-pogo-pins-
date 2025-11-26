@@ -5875,6 +5875,15 @@
 				(hide yes)
 			)
 		)
+		(property "PROD_ID" ""
+			(at 71.12 171.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "0806731e-e24d-4202-b858-7bbb9ae8afba")
 		)
@@ -5937,6 +5946,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 92.71 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PROD_ID" ""
 			(at 92.71 69.85 0)
 			(effects
 				(font
@@ -6079,6 +6097,15 @@
 				(hide yes)
 			)
 		)
+		(property "PROD_ID" ""
+			(at 154.94 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "5a1fc182-4c74-4dad-8371-942ad49e4abb")
 		)
@@ -6155,6 +6182,15 @@
 				(hide yes)
 			)
 		)
+		(property "PROD_ID" ""
+			(at 58.42 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "71cc68b5-894b-4b97-8a5c-dafe07302241")
 		)
@@ -6216,6 +6252,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 102.87 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PROD_ID" ""
+			(at 102.87 148.59 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6293,6 +6338,15 @@
 				(hide yes)
 			)
 		)
+		(property "PROD_ID" ""
+			(at 165.1 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "2cd6e638-61f4-4dee-a231-4dba38d09614")
 		)
@@ -6353,6 +6407,15 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 74.93 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PROD_ID" ""
 			(at 74.93 133.35 0)
 			(effects
 				(font
@@ -6505,6 +6568,15 @@
 				(hide yes)
 			)
 		)
+		(property "PROD_ID" ""
+			(at 223.52 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "981d58b1-36d0-4d83-99c1-1609a7e1b76b")
 		)
@@ -6595,6 +6667,15 @@
 			)
 		)
 		(property "Description" "800 mA Fixed Low Drop Positive Voltage Regulator (ldo). Max input 15V. Fixed Output 5.0V. TO-220-3"
+			(at 78.74 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PROD_ID" ""
 			(at 78.74 67.31 0)
 			(effects
 				(font
@@ -6732,6 +6813,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 71.12 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PROD_ID" ""
+			(at 71.12 165.1 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7073,6 +7163,15 @@
 				(hide yes)
 			)
 		)
+		(property "PROD_ID" ""
+			(at 181.61 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9a1e7d6c-2ccc-40b2-83e8-c2bf44d8e356")
 		)
@@ -7155,6 +7254,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 115.57 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PROD_ID" ""
+			(at 115.57 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7364,6 +7472,15 @@
 				(hide yes)
 			)
 		)
+		(property "PROD_ID" ""
+			(at 128.27 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "8"
 			(uuid "96f2a6d7-d638-4620-b654-f8f59eb3f350")
 		)
@@ -7527,6 +7644,15 @@
 		)
 		(property "Description" "Resistor, small symbol"
 			(at 102.87 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PROD_ID" ""
+			(at 102.87 146.05 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7736,6 +7862,15 @@
 				(hide yes)
 			)
 		)
+		(property "PROD_ID" ""
+			(at 144.78 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "bed1c1d0-f999-4c15-bacf-652663a2afff")
 		)
@@ -7798,6 +7933,15 @@
 		)
 		(property "Description" "Pin Header male with pin space 2.54mm. Pin Count -8"
 			(at 168.91 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PROD_ID" ""
+			(at 168.91 123.19 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7882,6 +8026,15 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x04, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 255.27 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PROD_ID" ""
 			(at 255.27 137.16 0)
 			(effects
 				(font
